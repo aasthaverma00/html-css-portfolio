@@ -1,0 +1,421 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+     width: 100vw;
+     min-height: 100vh;
+     margin: 0;
+    font-family: "Urbanist", sans-serif;
+    background-image: linear-gradient(to right bottom, #100f10, #151117, #18131d, #191525, #17182d, #141f36, #0e2640, #002d48, #003a51, #004656, #005259, #105e59);
+    color: white;
+}
+.navbar {
+    height: 3.6rem;
+    width: 90%;
+    
+    background-color: rgb(10, 4, 59);
+    margin: 2rem auto;
+    margin-top: 1.9rem;
+    display: flex;
+    justify-content: flex-end;
+    align-items:center; 
+    gap: 3rem;
+    border-radius: 2rem;
+    font-size: 1.4rem;
+}
+.portfolio{
+    margin-right: auto;
+    margin-left: 3rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 2.5rem;
+    text-shadow: 2px 1px 5px rgb(231, 22, 126);
+    padding-bottom: 0.5rem;
+}
+
+a{
+    color: white;  
+}
+.contact{
+    margin-right: 3rem;
+}
+
+a:hover{
+    cursor: pointer;    
+    color:rgb(122, 150, 104);
+    text-shadow: 3px 2px 8px rgb(10, 201, 140);
+  
+}
+    
+.container{
+    margin-top: 3rem;
+    margin-left: 0;
+    padding-left: 8rem;
+}
+#Namaste{
+    font-size: 3.5rem;
+    font-family: "Urbanist", sans-serif;
+     position: relative;
+    line-height: 4rem;
+    color: color-mix(in srgb-linear, rgb(58, 58, 71) 50%, rgb(19, 174, 86) 50%);
+}
+
+#Namaste::after{
+    content: "Namaste(); I'm";
+    animation: greeting 10s infinite ;
+}
+
+/* keyframes */
+@keyframes greeting {
+    0%   { content: "Namaste(); I'm"; opacity: 1; }
+    25%  { content: "Namaskar(); I'm"; opacity: 1; }
+    50%  { content: "Hola(); I'm"; opacity: 1; }
+    75%  { content: "Hello(); I'm"; opacity: 1; }
+    100% { content: "ciao(); I'm"; opacity: 1; }
+} 
+
+
+
+#name{
+    font-family: "Oleo Script", system-ui;
+    font-size: 4.5rem;
+    font-weight: 800;
+    background-color: linear-gradient(to right bottom, #3c063c, #38053d, #34053d, #30043e, #2b043e, #210f44, #131748, #001d4b, #00274a, #002e43, #00333a, #1b3634);
+    
+    margin-left: -0.5rem;
+}
+.intro{
+    font-size: 4.5rem;
+    font-weight: 500;
+    line-height: 3rem;
+    font-family: "Luckiest Guy", cursive;
+    background-image: linear-gradient(to right bottom, #675774, #6f5d82, #766391, #7c69a0, #8170b0, #7e67a2, #7a5e95, #755588, #5f3e5f, #432a3b, #26181e, #000000);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+}
+.myintro{
+    width: 50%;
+    font-family: "Urbanist", sans-serif;
+    font-size: 2rem;
+    margin-top: 2rem;
+    white-space: pre-line;
+}
+
+aside{
+  position: absolute;
+  top: 15%;
+  right: 10rem;
+}
+
+.container2{
+  width: 40rem;
+  height: 40rem;
+
+}
+
+
+.container2 img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.container2 img {
+  opacity: 0;
+  transform: translateY(30px) scale(0.95);
+  animation: imgFadeUp 1.5s ease forwards;
+  animation-delay: 0.6s;
+}
+
+@keyframes imgFadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+
+
+/* initially hidden & slide up */
+.fade-up {
+  opacity: 0;
+  transform: translateY(50px);
+  animation: fadeUp 1s forwards;
+  animation-delay: 1s; /* animation start after 1s */
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+#skills {
+  width: 100%;
+  min-height: auto;  /* page height */
+  padding: 5rem;
+  margin-top: 9%;
+  /* background-image: linear-gradient(to right bottom, #100f10, #151117, #18131d, #191525, #17182d, #141f36, #0e2640, #002d48, #003a51, #004656, #005259, #105e59);
+  color: white; */
+  color: white;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  
+  /* start hidden and slightly lower */
+  opacity: 0;
+  transform: translateY(50px);
+  animation: fadeUp 1.5s forwards;
+  animation-delay: 0.5s;
+}
+
+
+
+
+/* heading */
+#skills h2 {
+  font-size: 7rem;
+  margin-bottom: 2rem;
+  color: rgb(33, 123, 133);
+}
+
+/* skills grid */
+.skill-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  justify-items: center;
+  align-items: center;
+}
+
+.skill-list div img {
+  width: 250px;
+  height: 300px;
+  background-color: white;
+  object-fit: contain;
+  border-radius: 10px;
+
+}
+
+img{
+  max-width: 100%;
+  height: auto;
+}
+
+.skill-list div p{
+    font-size: 2rem;
+    padding: 2rem;
+}
+.skill-list div img:hover {
+  transform: scale(1.1);
+}
+
+
+/* responsive */
+@media (max-width: 768px){
+  .skill-list { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 480px){
+  .skill-list { grid-template-columns: 1fr; }
+}
+
+.page3{
+  width: 100%;
+  min-height: auto;
+  display: grid;
+  
+  place-items: center;
+}
+.page3 p{
+  margin: auto;
+  margin-left: 3rem;
+  margin-top: 4rem;
+  font-size: 3rem;
+  white-space: pre-line;
+  font-family: "Urbanist", sans-serif;
+}
+
+.page3 h2{
+  font-size: 6rem;
+  font-weight: 900;
+  margin-top: -20rem;
+
+}
+.contact-page{
+  width: 100%;
+  padding-bottom:10rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-top: 10%;
+  margin-bottom: 10%;
+}
+
+.contact-page h2{
+  font-size: 6rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  
+}
+
+.contact-page p{
+  font-size: 2rem;
+  white-space: pre-line;
+  margin-bottom: 3rem;
+  font-family: "Luckiest Guy", cursive;
+}
+
+.contact-form{
+  width: 40rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.contact-form input,
+.contact-form textarea{
+  padding: 1.2rem;
+  font-size: 1.6rem;
+  border-radius: 0.5rem;
+  border: none;
+  outline: none;
+}
+
+.contact-form textarea{
+  height: 10rem;
+  resize: none;
+}
+
+.contact-form button{
+  padding: 1.2rem;
+  font-size: 1.8rem;
+  background-color: #21a179;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.contact-form button:hover{
+  background-color: #1b8a66;
+}
+
+
+
+/* Responsive */
+
+
+@media (max-width: 480px){
+
+  /* navbar */
+  .navbar{
+    height: auto;
+    gap: 1.2rem;
+    padding: 1rem;
+    font-size: 1.2rem;
+    
+    flex-wrap: wrap;          
+    justify-content: center; 
+  }
+ .container2{
+  margin-top: 3rem;
+ }
+  .portfolio{
+    width: 100%;             
+    text-align: center;       
+    
+    margin: 0;
+    font-size: 1.8rem;
+    margin-left: 1rem;
+  }
+
+  /* hero section */
+  .container{
+    padding-left: 2rem;
+  }
+
+  #Namaste{
+    font-size: 2.5rem;
+  }
+
+  #name{
+    font-size: 3rem;
+  }
+
+  .intro{
+    font-size: 2.5rem;
+    line-height: 3rem;
+  }
+
+  .myintro{
+    width: 100%;
+    font-size: 1.5rem;
+  }
+
+  /* image */
+  aside{
+    position: static;
+    margin-top: 3rem;
+    display: flex;
+    justify-content: center;
+  }
+
+  .container2{
+    width: 22rem;
+    height: 22rem;
+  }
+
+  /* skills */
+  #skills h2{
+    font-size: 4rem;
+  }
+
+  /* contact */
+  .contact-page{
+    padding: 2rem;
+    text-align: left;
+    align-items: flex-start;
+  }
+
+  .contact-page h2{
+    font-size: 3.5rem;
+  }
+
+  .contact-page p{
+    font-size: 1.6rem;
+  }
+
+  .contact-form{
+    width: 100%;
+  }
+}
+
+/* 
+for i pad */
+@media (max-width: 768px){
+  .navbar{
+    flex-wrap: wrap;
+    justify-content: center; /* wrap ke baad center aligned */
+    padding: 1rem;
+  }
+
+  .portfolio{
+    font-size: 2.2rem;
+    margin: 0 auto 1rem auto; /* wrap ke baad center top */
+  }
+
+  .navbar a{
+    font-size: 1.2rem;
+    margin: 0.5rem;
+  }
+}
